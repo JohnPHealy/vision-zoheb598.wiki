@@ -12,3 +12,5 @@ With my idea in place, I have to come up with the design. I want to squeeze as m
 * A player found out they could take a shortcut if they gained momentum and made a large jump. I thought about removing this but most people only found out about this by already being there, dying and going back to the start. I kept it in because players who have reached that point should have the ability to quickly go back to where they previously were.
 * Lastly I was told to change the single floating tiles art style to that of a platform instead because the one I had looked abnormal. 
 
+## My process shown visually
+https://drive.google.com/file/d/1Ho91RpHS0wWDWL1U6nAx-Be_vRXna9wi/view?usp=sharing
